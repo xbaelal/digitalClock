@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav">
+      <ul>
+        <li class="clockLink">Clock</li>
+        <li class="timerLink">Timer</li>
+      </ul>
+    </nav>
+    <section class="clockSection section">
+      <div class="main">
+        <div class="clock">
+          <h2>CURRENT TIME</h2>
+          <h1 class="timeDisplay"></h1>
+        </div>
+      </div>
+    </section>
+    <section class="timerSection section">
+      <div class="main">
+        <div class="timerContainer">
+          <div class="functions">
+            <div class="numberInp">
+              <input type="number" placeholder="Minutes" id="timerInp" />
+            </div>
+            <div class="buttons">
+              <button class="start">Start</button>
+              <button class="pause">Pause</button>
+              <button class="reset">Reset</button>
+            </div>
+          </div>
+          <div class="timer">
+            <h1 class="timerClock">00:00</h1>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

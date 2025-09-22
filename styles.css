@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Asimovian&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Asimovian", sans-serif;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.nav {
+  ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 1.2em;
+    li {
+      display: inline-block;
+      padding: 0.7em 1.4em;
+      margin: 2em 1em;
+      background-color: #f18805;
+      color: #0e1428;
+      font-size: 20px;
+      border-radius: 1em;
+      cursor: pointer;
+    }
+  }
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.main {
+  background-color: #0e1428;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2em;
+  padding: 7em;
+  width: 30%;
+  height: 40%;
+  text-align: center;
+
+  .clock {
+    h2 {
+      color: #f18805;
+    }
+    h1 {
+      color: #f0a202;
+    }
+  }
+}
+
+.timerSection {
+  .main {
+    input::-webkit-outer-spin-button,
+    input::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+
+    input[type="number"] {
+      -moz-appearance: textfield;
+    }
+
+    .functions {
+      display: flex;
+      gap: 1em;
+      padding-bottom: 1em;
+
+      .numberInp {
+        input {
+          background-color: #ffffff;
+          color: #0e1428;
+          border: none;
+          padding: 0.5em;
+          border-radius: 1em;
+          outline: none;
+        }
+      }
+
+      .buttons {
+        display: flex;
+        gap: 0.5em;
+        button {
+          background-color: #f18805;
+          color: #0e1428;
+          border: none;
+          padding: 0.5em;
+          border-radius: 1em;
+        }
+      }
+    }
+  }
+}
+
+.timerClock {
+  color: #f0a202;
+}
+
+@media (max-width: 900px) {
+  .main {
+    padding: 8em 5em;
+    width: 90%;
+  }
+  .functions {
+    flex-direction: column;
+    .buttons {
+      justify-content: center;
+    }
+  }
+}
